@@ -66,7 +66,7 @@ COPY = {
             "lede": "Noleggio con conducente per la città, l’aeroporto Catullo e il Veneto. Prezzo fisso prima di partire.",
             "fact": "Sede a Verona. Si parla italiano, inglese e sinhala.",
             "intro_h": "Noleggio con conducente",
-            "intro": "L’NCC è un’auto privata con autista, su prenotazione. Non c’è tassametro: la tariffa si accorda prima. Entriamo in ZTL. Ti viene a prendere Bimal Fernando.",
+            "intro": "L’NCC è un’auto privata con autista, su prenotazione. Non c’è tassametro: la tariffa si accorda prima. Entriamo in ZTL.",
             "points": [
                 "Prezzo concordato, senza tassametro",
                 "Ritiro all’indirizzo che indichi",
@@ -173,7 +173,7 @@ COPY = {
             "lede": "Private car with driver for the city, Verona Airport (Catullo) and Veneto. Fare agreed before you ride.",
             "fact": "Based in Verona. Italian, English and Sinhala spoken.",
             "intro_h": "Hire with driver",
-            "intro": "This is an NCC service: a booked private car, not a street taxi. There is no meter. The price is set first. We can enter limited-traffic zones. Bimal Fernando comes to collect you.",
+            "intro": "This is an NCC service: a booked private car, not a street taxi. There is no meter. The price is set first. We can enter limited-traffic zones.",
             "points": [
                 "Agreed fare, no meter",
                 "Pick-up at the address you give",
@@ -263,7 +263,7 @@ COPY = {
             "lede": "නගරයට, කැටුලෝ ගුවන්තොටුපළට සහ වෙනෙටෝ ප්‍රාන්තයට රියදුරු සමඟ පෞද්ගලික වාහනයක්. මිල ගමනට පෙර එකඟ වේ.",
             "fact": "වෙරෝනා නගරයේ ස්ථානගතයි. සිංහල, ඉංග්‍රීසි සහ ඉතාලි කතා කරයි.",
             "intro_h": "රියදුරු සමඟ වාහන කුලිය",
-            "intro": "මෙය ඉතාලි NCC සේවාවකි: වීදියෙන් අල්ලන ටැක්සියක් නොවේ, කලින් වෙන්කරන පෞද්ගලික රථයකි. මීටරයක් නැත. මිල කලින් තීරණය වේ. නගර ZTL කලාපවලට ඇතුළු විය හැක. ඔබව රැගෙන යන්නේ Bimal Fernando.",
+            "intro": "මෙය ඉතාලි NCC සේවාවකි: වීදියෙන් අල්ලන ටැක්සියක් නොවේ, කලින් වෙන්කරන පෞද්ගලික රථයකි. මීටරයක් නැත. මිල කලින් තීරණය වේ. නගර ZTL කලාපවලට ඇතුළු විය හැක.",
             "points": [
                 "මීටරයක් නැත, මිල කලින් එකඟයි",
                 "ඔබ කියන ලිපිනයෙන් රැගෙන යයි",
