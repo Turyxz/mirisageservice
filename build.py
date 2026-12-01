@@ -491,7 +491,7 @@ def home_page(lang: str) -> str:
     c = COPY[lang]
     h = c["home"]
     card_href = {"city": PAGES["home"][lang] + "#services", "airport": PAGES["airport"][lang], "work": PAGES["veneto"][lang]}
-    imgs = {"city": "/img/image1.jpeg", "airport": "/img/image2.jpeg", "work": "/img/image3.jpeg"}
+    imgs = {"city": "/img/image1.jpeg", "airport": "/img/image2.jpeg", "work": "/img/elegant.jpeg"}
     services = []
     for title, text, key in h["cards"]:
         services.append(
@@ -521,7 +521,7 @@ def home_page(lang: str) -> str:
         <p>{h['intro']}</p>
         <ul class="points">{points}</ul>
       </div>
-      <img src="/img/perchemirisage.jpeg" alt="">
+      <img src="/img/image3.jpeg" alt="">
     </div>
   </section>
   <section class="section section-alt" id="services">
