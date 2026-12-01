@@ -426,11 +426,11 @@ def head(lang: str, page: str, extra_title=None) -> str:
     <meta property="og:locale" content="{'it_IT' if lang=='it' else 'en_GB' if lang=='en' else 'si_LK'}">
     <meta name="twitter:card" content="summary_large_image">
     {hrefs(page, lang)}
-    <link rel="icon" href="/img/logo.png" type="image/png">
-    <link rel="apple-touch-icon" href="/img/logo.png">
+    <link rel="icon" href="/img/logo.png?v=2" type="image/png">
+    <link rel="apple-touch-icon" href="/img/logo.png?v=2">
     <link rel="preconnect" href="https://fonts.bunny.net">
     <link rel="stylesheet" href="https://fonts.bunny.net/css?family=fraunces:600,700|source-sans-3:400,600|noto-sans-sinhala:400,600,700&display=swap">
-    <link rel="stylesheet" href="/css/site.css?v=2">
+    <link rel="stylesheet" href="/css/site.css?v=3">
     {schema(lang, page)}
 </head>"""
 
@@ -443,7 +443,7 @@ def header(lang: str, page: str) -> str:
 <header class="site-header">
   <div class="wrap nav">
     <a class="brand" href="{PAGES['home'][lang]}">
-      <img src="/img/logo.png" alt="Mirisage Service">
+      <img src="/img/logo.png?v=2" alt="Mirisage Service">
       <span class="brand-name">Mirisage Service<br>{c['brand_sub']}</span>
     </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-panel">{c['menu']}</button>
