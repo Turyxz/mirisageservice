@@ -405,7 +405,7 @@ a.btn-navy:hover {
   margin-top: 1.4rem;
 }
 
-.contact-grid a { color: var(--chrome); }
+.contact-grid a:not(.btn) { color: var(--chrome); }
 dl { margin: 0; }
 dt {
   font-size: 0.8rem;
