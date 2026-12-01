@@ -429,8 +429,8 @@ def head(lang: str, page: str, extra_title=None) -> str:
     <link rel="icon" href="/img/logo.png?v=2" type="image/png">
     <link rel="apple-touch-icon" href="/img/logo.png?v=2">
     <link rel="preconnect" href="https://fonts.bunny.net">
-    <link rel="stylesheet" href="https://fonts.bunny.net/css?family=fraunces:600,700|source-sans-3:400,600|noto-sans-sinhala:400,600,700&display=swap">
-    <link rel="stylesheet" href="/css/site.css?v=4">
+    <link rel="stylesheet" href="https://fonts.bunny.net/css?family=source-sans-3:400,600|noto-sans-sinhala:400,600,700&display=swap">
+    <link rel="stylesheet" href="/css/site.css?v=6">
     {schema(lang, page)}
 </head>"""
 
@@ -492,20 +492,19 @@ def home_page(lang: str) -> str:
     h = c["home"]
     card_href = {"city": PAGES["home"][lang] + "#services", "airport": PAGES["airport"][lang], "work": PAGES["veneto"][lang]}
     imgs = {"city": "/img/image1.jpeg", "airport": "/img/image2.jpeg", "work": "/img/image3.jpeg"}
-    cards = []
+    services = []
     for title, text, key in h["cards"]:
-        cards.append(
-            f'<a class="card" href="{card_href[key]}"><img src="{imgs[key]}" alt=""><div class="card-body"><h3>{title}</h3><p>{text}</p></div></a>'
+        services.append(
+            f'<a class="service" href="{card_href[key]}"><img src="{imgs[key]}" alt="{title}"><div class="service-copy"><h3>{title}</h3><p>{text}</p></div></a>'
         )
     points = "".join(f"<li>{p}</li>" for p in h["points"])
-    places = "".join(f"<span>{p}</span>" for p in h["places"])
+    places = " · ".join(h["places"])
     return f"""{head(lang, "home")}
 {header(lang, "home")}
 <main id="main">
   <section class="hero">
     <img src="/img/elegant.jpeg" alt="">
     <div class="wrap hero-copy">
-      <p class="kicker">{h['kicker']}</p>
       <h1>{h['h1']}</h1>
       <p class="lede">{h['lede']}</p>
       <p class="fact">{h['fact']}</p>
@@ -528,14 +527,14 @@ def home_page(lang: str) -> str:
   <section class="section section-alt" id="services">
     <div class="wrap">
       <h2>{h['serv_h']}</h2>
-      <div class="cards">{''.join(cards)}</div>
+      <div class="services">{''.join(services)}</div>
     </div>
   </section>
   <section class="section" id="coverage">
     <div class="wrap">
       <h2>{h['cover_h']}</h2>
       <p class="lede">{h['cover']}</p>
-      <div class="destinations">{places}</div>
+      <p class="places">{places}</p>
     </div>
   </section>
   <section class="section section-alt">
@@ -585,7 +584,6 @@ def inner_page(lang: str, key: str) -> str:
   <section class="hero" style="min-height:70svh">
     <img src="{img}" alt="">
     <div class="wrap hero-copy">
-      <p class="kicker">{h['kicker']}</p>
       <h1>{p['h1']}</h1>
       <p class="lede">{p['lede']}</p>
       <div class="hero-actions">
