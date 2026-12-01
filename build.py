@@ -430,7 +430,7 @@ def head(lang: str, page: str, extra_title=None) -> str:
     <link rel="apple-touch-icon" href="/img/logo.png?v=2">
     <link rel="preconnect" href="https://fonts.bunny.net">
     <link rel="stylesheet" href="https://fonts.bunny.net/css?family=fraunces:600,700|source-sans-3:400,600|noto-sans-sinhala:400,600,700&display=swap">
-    <link rel="stylesheet" href="/css/site.css?v=3">
+    <link rel="stylesheet" href="/css/site.css?v=4">
     {schema(lang, page)}
 </head>"""
 
@@ -446,7 +446,7 @@ def header(lang: str, page: str) -> str:
       <img src="/img/logo.png?v=2" alt="Mirisage Service">
       <span class="brand-name">Mirisage Service<br>{c['brand_sub']}</span>
     </a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-panel">{c['menu']}</button>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="{c['menu']}"><span></span><span></span><span></span></button>
     <div class="nav-panel" id="nav-panel">
       <ul class="nav-links">
         <li><a href="{PAGES['home'][lang]}">{c['nav_home']}</a></li>

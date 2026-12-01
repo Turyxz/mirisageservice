@@ -203,12 +203,37 @@ html[lang="si"] .brand-name { font-family: var(--si); }
 
 .menu-toggle {
   display: none;
+  position: relative;
   background: none;
   border: 0;
   width: 2.75rem;
   height: 2.75rem;
-  font-size: 1.4rem;
+  padding: 0;
+  margin-left: auto;
+  cursor: pointer;
   color: var(--navy);
+  flex-shrink: 0;
+}
+.menu-toggle span {
+  position: absolute;
+  left: 0.7rem;
+  right: 0.7rem;
+  height: 2px;
+  background: currentColor;
+  border-radius: 1px;
+  transition: transform 0.18s ease, opacity 0.18s ease, top 0.18s ease;
+}
+.menu-toggle span:nth-child(1) { top: 0.92rem; }
+.menu-toggle span:nth-child(2) { top: 1.32rem; }
+.menu-toggle span:nth-child(3) { top: 1.72rem; }
+.nav.open .menu-toggle span:nth-child(1) {
+  top: 1.32rem;
+  transform: rotate(45deg);
+}
+.nav.open .menu-toggle span:nth-child(2) { opacity: 0; }
+.nav.open .menu-toggle span:nth-child(3) {
+  top: 1.32rem;
+  transform: rotate(-45deg);
 }
 
 /* Hero */
